@@ -1,0 +1,35 @@
+{
+  "duplicate_tx_ids": 0,
+  "null_feature_cells": 0,
+  "time_step_min": 1,
+  "time_step_max": 49,
+  "nodes_missing_from_classes_file": 0,
+  "label_counts": {
+    "illicit": 4545,
+    "licit": 42019,
+    "unknown": 157205
+  },
+  "edges_total": 234355,
+  "edges_dropped_unknown_id": 0,
+  "edges_dropped_self_loop": 0,
+  "edges_dropped_duplicate": 0,
+  "edges_kept": 234355,
+  "edges_crossing_time_steps": 0,
+  "split_counts": {
+    "train": {
+      "labelled": 23606,
+      "illicit": 2219,
+      "illicit_rate": 0.094
+    },
+    "val": {
+      "labelled": 6288,
+      "illicit": 1243,
+      "illicit_rate": 0.1977
+    },
+    "test": {
+      "labelled": 16670,
+      "illicit": 1083,
+      "illicit_rate": 0.065
+    }
+  }
+}

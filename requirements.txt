@@ -1,0 +1,6 @@
+streamlit>=1.40
+xgboost>=2.1
+pandas>=2.2
+numpy
+pyarrow>=15
+altair>=5
